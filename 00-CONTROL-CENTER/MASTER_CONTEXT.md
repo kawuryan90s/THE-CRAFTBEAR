@@ -83,3 +83,15 @@ When an important TCB decision or deliverable is finalized:
 5. Never overwrite an approved asset without retaining the previous version or recording the change.
 6. If a file cannot be uploaded to GitHub through available tools, say so and provide a clear alternative; never pretend it was saved.
 7. Treat GitHub as the durable project archive, but continue using conversation memory only as a convenience, not as the sole source of truth.
+
+
+## 9. THE CRAFTBEAR brand identity and logo rules (approved 2026-12-15)
+- The user supplied the original THE CRAFTBEAR logo reference in the conversation.
+- The official tagline beneath THE CRAFTBEAR must be exactly **MUSIC CRAFT**. The phrase "STEADFAST • PROTECTIVE • HARMONIOUS" visible in the supplied reference is not the official tagline.
+- The absolute master logo symbol is ONLY the bear's head wearing its round glasses. Exclude the enneagram / numbered circular diagram and surrounding geometric elements.
+- The bear face's underlying structure, proportions, defining features, and round glasses must remain consistent.
+- The face/fur color treatment may change according to a release, campaign, or theme, but color variation must not redesign the face structure.
+- Full lockup: bear-head symbol + THE CRAFTBEAR wordmark + exact tagline MUSIC CRAFT.
+- Standalone symbol: bear head with glasses only, without the enneagram diagram.
+- Detailed rules are recorded in 00-CONTROL-CENTER/BRAND_IDENTITY_AND_LOGO_RULES.md.
+- IMPORTANT ASSET STATUS: the reference image was inspected in conversation but its binary image has NOT yet been committed to this repository. Do not claim the original image file is archived until the binary upload is verified.
