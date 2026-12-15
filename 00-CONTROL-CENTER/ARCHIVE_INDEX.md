@@ -4,6 +4,8 @@ Status labels: `PLANNED`, `SOURCE NEEDED`, `DRAFT`, `IN REVIEW`, `APPROVED`, `FI
 
 | Project | Artifact | Status | Notes |
 |---|---|---|---|
+| BRAND | Original logo reference image | SOURCE NEEDED | User supplied original black-and-gold logo reference; binary image upload still pending |
+| BRAND | Identity and logo rules | APPROVED | See 00-CONTROL-CENTER/BRAND_IDENTITY_AND_LOGO_RULES.md; master symbol is bear head with glasses only; official tagline MUSIC CRAFT |
 | PCBG | Album cover | SOURCE NEEDED | Manual/book-style maroon and gold cover; preserve approved source |
 | PCBG | Final lyrics / tracklist | SOURCE NEEDED | Seven-track tracklist recorded in master context |
 | PCBG | Rights evidence | SOURCE NEEDED | 15-page package reportedly submitted 2026-10-30; exact file not yet archived |
